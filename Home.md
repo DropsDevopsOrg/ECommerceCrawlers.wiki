@@ -1,8 +1,8 @@
-** Welcome to the ECommerceCrawlers wiki! **
+**Welcome to the ECommerceCrawlers wiki!**
 
 这是一个开源的爬虫项目，项目中的内容多为实用的技巧。同时整理借鉴了多为爬虫博客的精华。得到爬虫大牛的start······
 
-如何参与贡献？
+### 如何参与贡献？
 
 贡献内容包含且不仅限于：优秀的爬虫项目、对本项目中爬虫的优化、对本项目中爬虫添加详细说明或文档。
 
