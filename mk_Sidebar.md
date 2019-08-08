@@ -1,19 +1,86 @@
-## 测试
+# 爬虫指导
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+## 爬虫
 
-## Migration Guide
+### 🙋0x01 爬虫简介
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+**爬虫**
 
-## Communication
+爬虫是一种按照一定的规则，自动地抓取万维网信息的程序或者脚本。
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+**爬虫作用**
+- 市场分析：电商分析、商圈分析、一二级市场分析等
+- 市场监控：电商、新闻、房源监控等
+- 商机发现：招投标情报发现、客户资料发掘、企业客户发现等
 
+**网页介绍**
+
+- url
+- html
+- css
+- js
+
+**Roobots协议**
+
+无规矩不成方圆，Robots协议就是爬虫中的规矩，它告诉爬虫和搜索引擎哪些页面可以抓取，哪些不可以抓取。
+通常是一个叫作robots.txt的文本文件，放在网站的根目录下。
+
+### 🙋0x02爬取过程
+
+**获取数据**
+
+**模拟获取数据**
+
+### 🙋0x03解析数据
+
+**re**
+
+**beautifulsoup**
+
+**xpath**
+
+**yquery**
+
+**css**
+
+### 🙋0x04 存储数据
+
+小规模数据存储（文本）
+
+ - txt文本
+ - csv
+ - excel
+
+大规模数据存储（数据库）
+
+- mysql
+- redis
+- mongodb
+
+### 🙋0x05 反爬措施
+
+反爬
+
+反反爬
+
+### 🙋0x06 效率爬虫
+
+多线程
+
+多进程
+
+异步协程
+
+scrapy框架
+
+### 🙋0x07 可视化处理
+
+flask Web
+
+django Web
+
+tkinter 
+
+echarts
+
+electron
