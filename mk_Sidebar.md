@@ -1,7 +1,6 @@
 ## 爬虫指导
 
-<details>
-<summary><h3>🙋0x01 爬虫简介</h3></summary>
+### 🙋0x01 爬虫简介
  
 **爬虫**
 
@@ -17,22 +16,20 @@
 **Roobots协议**
 
 
-</details>
 
 
 
-<details>
-<summary>
+
 
 ### 🙋0x02爬取过程
-</summary>
+
 
 
 **获取数据**
 
 **模拟获取数据**
 
-</details>
+
 
 
 ### 🙋0x03解析数据
